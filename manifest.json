@@ -1,5 +1,5 @@
 {
- "surum": "0.107.0",
+ "surum": "0.108.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-05e024854a.pck",
+   "dosya": "oyun-755858f933.pck",
    "boyut": 6082796,
-   "sha256": "05e024854a290c6286ca635e235fc4bf2e535eea9830b41cb80eff5cb522ee68",
+   "sha256": "755858f933da4251f85ab7a06c3796acc65641af60430f8bffb30a9e438e4f76",
    "kaynak": null
   },
   {
@@ -56,10 +56,10 @@
   },
   {
    "ad": "doku_items.pck",
-   "dosya": "doku_items-ae44cbbc5e.pck",
+   "dosya": "doku_items-71ee7ddba9.pck",
    "boyut": 5296068,
-   "sha256": "ae44cbbc5e7fbefb7129f32954567bbdd204eb018d796ed6d85453b43506d6a5",
-   "kaynak": "5364380e345efc0949bb2c3b9181a9700734a68dee9345d6f4ab364c8cad6ff4"
+   "sha256": "71ee7ddba937f14ff3fe3632440f80100c9316072113441d3ae98cd2904d5109",
+   "kaynak": "b73c9b0022e4eae7095d7b6b347fae579524ec115afa7f88fe8c12eba53e18bb"
   },
   {
    "ad": "doku_road.pck",
@@ -98,17 +98,17 @@
   },
   {
    "ad": "doku_vehicles.pck",
-   "dosya": "doku_vehicles-06635d0bd4.pck",
+   "dosya": "doku_vehicles-3eedf98951.pck",
    "boyut": 3574876,
-   "sha256": "06635d0bd4de4a4e0b50979ccb46314067da345ef33d81b2ed233767acbfb513",
-   "kaynak": "589edd09e2cada88faefb358e39f4e0e0fddd4771f648366fbebeab4d3d8f996"
+   "sha256": "3eedf989514b4310d7d1b2a27fa0757f3cc76a8726cc4813919b709794d6ea02",
+   "kaynak": "ecd722ffda0f303c9fa7cd054668c5f5a45ea668a8d0668960454ec0c4151b3e"
   },
   {
    "ad": "doku_world.pck",
-   "dosya": "doku_world-fe565db171.pck",
+   "dosya": "doku_world-2b83dbb44c.pck",
    "boyut": 10593800,
-   "sha256": "fe565db171fb4fea5ae7fff5f3e0d57dc024693343bafea30a4aac75e8cac91a",
-   "kaynak": "a6715346f3292c2f13e8d2fc009af8ee7e136325d76c467ba119fd0af4e7d3b0"
+   "sha256": "2b83dbb44c26eedd45c9e0eb8888925b1804c9f99df3a8dd0597e315ec319d5b",
+   "kaynak": "bfffdf49597d739c9340980ffe6a1d568f46296ce0dc9daf7a61e47e456ed2c6"
   },
   {
    "ad": "model_animals.pck",
@@ -140,10 +140,10 @@
   },
   {
    "ad": "ses_hepsi.pck",
-   "dosya": "ses_hepsi-bc064af60e.pck",
-   "boyut": 2871432,
-   "sha256": "bc064af60ece2642cbbc5dade61fa26c3a0062f3aeac54d004f5ddff5d19c545",
-   "kaynak": "4875a61f4aa5a20c624a1fc6e8c400bc7a558dd7ddfa479877e722ef4ca69900"
+   "dosya": "ses_hepsi-350b61b7be.pck",
+   "boyut": 2871400,
+   "sha256": "350b61b7bed9524f0794d7efe84c33a26a1dc5522f232ff568a8a053d9c36a39",
+   "kaynak": "def4b0561067750689924e3095360ac8af71ef9fb4ee9cdc6940a67bba824d08"
   }
  ]
 }
