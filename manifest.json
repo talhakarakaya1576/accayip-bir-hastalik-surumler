@@ -1,5 +1,5 @@
 {
- "surum": "0.125.0",
+ "surum": "0.126.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-4c604578db.pck",
-   "boyut": 8204160,
-   "sha256": "4c604578db78818eb2cf42c6c5c9c460fada3ef18d46f6313cfe60c87145440a",
+   "dosya": "oyun-9a8327cfa3.pck",
+   "boyut": 9839768,
+   "sha256": "9a8327cfa3363c302896db54f28e11170a2decdda4863675ffdc8574764dcb4b",
    "kaynak": null
   },
   {
@@ -49,17 +49,17 @@
   },
   {
    "ad": "doku_icons.pck",
-   "dosya": "doku_icons-681150f68d.pck",
-   "boyut": 1167004,
-   "sha256": "681150f68d346636a9bf2804ead14e1fb8fd2fcd38a47f80f9804768ba1e5384",
-   "kaynak": "dbfe14fbeb2878a478e87b2b849f936a735f128bba522a3aebd97d2413851b97"
+   "dosya": "doku_icons-db3a35e835.pck",
+   "boyut": 1326480,
+   "sha256": "db3a35e835783510896482aaa68a7ab92f7b9794cd5fe6991118d8d77e51da90",
+   "kaynak": "0a6e62a2cf3fbd2c093fe6bd0d5e772da05f07cf9afa5d3087d8d80c9e6d9af9"
   },
   {
    "ad": "doku_items.pck",
-   "dosya": "doku_items-a6a99c46a7.pck",
-   "boyut": 6485704,
-   "sha256": "a6a99c46a7c310f9b9c650650da0e2ac4b5da10ed5741797a66a5dcf2fd561fd",
-   "kaynak": "0892f630323112c6934806b28cbbc64b556a8a9bdfe38508200a7f690bc80a4c"
+   "dosya": "doku_items-4d975cf60d.pck",
+   "boyut": 8113556,
+   "sha256": "4d975cf60d7cda92c779a3dc6b16fa3ce6ce315181a0f6f04faece8118d8b11c",
+   "kaynak": "77f991f886f141f685184088231a4199e4c291519b395cd375a587bd036f6522"
   },
   {
    "ad": "doku_road.pck",
@@ -70,10 +70,10 @@
   },
   {
    "ad": "doku_structures.pck",
-   "dosya": "doku_structures-13617b902b.pck",
-   "boyut": 21228728,
-   "sha256": "13617b902b48875f47221768768ea4f19803b745c1f48ec6074035ed55f25a0d",
-   "kaynak": "a02ee1f8d20cbe9850ef1651413a427c9b49f950f38009edce75af064d2d0331"
+   "dosya": "doku_structures-b5580c7a14.pck",
+   "boyut": 32460912,
+   "sha256": "b5580c7a14e915e50f8aff9564868bff19b915179497e894f14fcbdc0d374620",
+   "kaynak": "2ee2cb0a2cafe877e3efeae082641c1aaebd92ff84ba8e6fbc81cf04915fb807"
   },
   {
    "ad": "doku_terrain.pck",
