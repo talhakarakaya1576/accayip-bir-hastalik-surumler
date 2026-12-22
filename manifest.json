@@ -1,5 +1,5 @@
 {
- "surum": "0.115.1",
+ "surum": "0.116.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-91a2d58834.pck",
-   "boyut": 7415528,
-   "sha256": "91a2d58834221e16b5bec077fc50430dd1427f3b5aba2fed8894fa92f7492579",
+   "dosya": "oyun-bdec68ccb5.pck",
+   "boyut": 7418984,
+   "sha256": "bdec68ccb5bc67d8bd37962b60490825f0e89fea44a1fc273ee8fbb8fb54c5ba",
    "kaynak": null
   },
   {
@@ -112,31 +112,31 @@
   },
   {
    "ad": "model_animals.pck",
-   "dosya": "model_animals-f0a4d6fc2b.pck",
+   "dosya": "model_animals-1727f9a3d4.pck",
    "boyut": 323800,
-   "sha256": "f0a4d6fc2b476cb8b8be655651b0832dad1243e1395e4ba9ed3e972064d2b65e",
-   "kaynak": "670335e15ec8098ea808bb6438185d47f5b9f7db1ce88f3737ee556ad654f014"
+   "sha256": "1727f9a3d4ab4ef29d7c589f8d41fb9fc06616ba1d374e6ea12a76596930cb00",
+   "kaynak": "2e755fd11250017c7ab1aefcb2f5975a6a539afd6a1a2dde6222adafa2d9f766"
   },
   {
    "ad": "model_characters.pck",
-   "dosya": "model_characters-fc727a1054.pck",
+   "dosya": "model_characters-b52d00579d.pck",
    "boyut": 20540172,
-   "sha256": "fc727a105458c8aa0d5cea02233b1f495a088587dafb42a0ea69979eb4eb4f47",
-   "kaynak": "04258cf0a8f9f159df99525a67d9218350add5b54cfff291d6234e8055a3e7d0"
+   "sha256": "b52d00579d7330a9672f89f70bcd638756eb6b7097d51b07ce2d93b60621e1ca",
+   "kaynak": "145800f9da99b1903811280167fdb5fc434e2a65da6ca6667b1391a428c0f39c"
   },
   {
    "ad": "model_items.pck",
-   "dosya": "model_items-481a9e978c.pck",
+   "dosya": "model_items-36b02c0c2b.pck",
    "boyut": 682332,
-   "sha256": "481a9e978c9f2a1b8771c02ca1d1beea1b263601cd8c6fe00c1717b5fc4415fc",
-   "kaynak": "6913aec724a84a569213513162511fa9b4ae70809720afba06dddd914024f589"
+   "sha256": "36b02c0c2b94e916a9c83a11c4b83d566f17f652fde96eb4c776020103b7f54d",
+   "kaynak": "b0dcee33e14df40ae6a209bb1e0ace99ee85b5dac36425b7b7039414f6af9191"
   },
   {
    "ad": "model_world.pck",
-   "dosya": "model_world-100007ea6b.pck",
+   "dosya": "model_world-cbb5982ae5.pck",
    "boyut": 1413036,
-   "sha256": "100007ea6b91966791fd497f772236d65d8d4118a8b10868a5c35e0f51037ccf",
-   "kaynak": "5c8f0ef709524ced5c3151b5c35fc80be0fbf1fd3d3514408f16e9ba0428d8e1"
+   "sha256": "cbb5982ae54ed519d342dc174a2124d58591ebf5019aa83c08432318ee07b8c6",
+   "kaynak": "6659ec2757b34b1490bce7aa1962c7ecdd1982563631d930db1a1d3179cb9b63"
   },
   {
    "ad": "ses_hepsi.pck",
