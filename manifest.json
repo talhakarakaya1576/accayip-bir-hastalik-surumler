@@ -1,5 +1,5 @@
 {
- "surum": "0.109.5",
+ "surum": "0.109.6",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-9aeb20abef.pck",
+   "dosya": "oyun-a44f7cf487.pck",
    "boyut": 6114124,
-   "sha256": "9aeb20abefa7f50bad841867bb8997b5bebb8a4062834feff2e5be574d4de406",
+   "sha256": "a44f7cf487b607a5ed1942f299bcb107c778adad218c61c85430de1204181daf",
    "kaynak": null
   },
   {
@@ -112,31 +112,31 @@
   },
   {
    "ad": "model_animals.pck",
-   "dosya": "model_animals-904f98d66f.pck",
+   "dosya": "model_animals-b961389948.pck",
    "boyut": 323800,
-   "sha256": "904f98d66f82b4ccde08dfbee22197e344e130f7c01aaa96d388f6615bbeebb9",
-   "kaynak": "2e755fd11250017c7ab1aefcb2f5975a6a539afd6a1a2dde6222adafa2d9f766"
+   "sha256": "b9613899486aa73597f348c60c4b82a9f5f82dc757ff37558e4d0fb58a567fb4",
+   "kaynak": "670335e15ec8098ea808bb6438185d47f5b9f7db1ce88f3737ee556ad654f014"
   },
   {
    "ad": "model_characters.pck",
-   "dosya": "model_characters-5d596846e4.pck",
-   "boyut": 20303756,
-   "sha256": "5d596846e4150296dd979ac51709559143353616b9689869cf5dca4a3bea0d5e",
-   "kaynak": "df99ac7c89a50ad38a1a3088eed5cc795851c9acfa8c224f0c864bc66375b8a5"
+   "dosya": "model_characters-edc0c86458.pck",
+   "boyut": 20315852,
+   "sha256": "edc0c86458641f6f96aaf5e99e36b76a93bd1a13d1a93c6546c4611c76d2deb8",
+   "kaynak": "04258cf0a8f9f159df99525a67d9218350add5b54cfff291d6234e8055a3e7d0"
   },
   {
    "ad": "model_items.pck",
-   "dosya": "model_items-c358e8d6f2.pck",
+   "dosya": "model_items-925e0e029b.pck",
    "boyut": 682332,
-   "sha256": "c358e8d6f2904d5de0c71048b827a3ca7afb2794f5140c6cf301227c42639485",
-   "kaynak": "b0dcee33e14df40ae6a209bb1e0ace99ee85b5dac36425b7b7039414f6af9191"
+   "sha256": "925e0e029ba51c1081ed8bc53183808739e96ed34ba907cea87be866e5fb51cd",
+   "kaynak": "6913aec724a84a569213513162511fa9b4ae70809720afba06dddd914024f589"
   },
   {
    "ad": "model_world.pck",
-   "dosya": "model_world-7c02f636ce.pck",
-   "boyut": 1413036,
-   "sha256": "7c02f636ce7b7bef16dceae2a8a3898897cb9cb0861acc56d7b65cd150b5ba5e",
-   "kaynak": "6659ec2757b34b1490bce7aa1962c7ecdd1982563631d930db1a1d3179cb9b63"
+   "dosya": "model_world-1a045e7fa4.pck",
+   "boyut": 1413068,
+   "sha256": "1a045e7fa4f789f74695f0c40fea072dec6a700843285737e99e341334bf4b39",
+   "kaynak": "5c8f0ef709524ced5c3151b5c35fc80be0fbf1fd3d3514408f16e9ba0428d8e1"
   },
   {
    "ad": "ses_hepsi.pck",
