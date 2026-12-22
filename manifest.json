@@ -1,5 +1,5 @@
 {
- "surum": "0.130.1",
+ "surum": "0.131.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-7c50bd45be.pck",
-   "boyut": 13286420,
-   "sha256": "7c50bd45be692d9bb53d08eeed7e2bd08f85453d2b11d2fff1ea0e0f21d8a73e",
+   "dosya": "oyun-59e1c67f1c.pck",
+   "boyut": 13969636,
+   "sha256": "59e1c67f1cdf0a01e4c3be1e636fc863e70f6d2c04e85168a74b75ed5f541420",
    "kaynak": null
   },
   {
@@ -49,17 +49,17 @@
   },
   {
    "ad": "doku_icons.pck",
-   "dosya": "doku_icons-380f651265.pck",
-   "boyut": 1498972,
-   "sha256": "380f6512659dfff50ead81320d64ae4595d78895f5bc0cb8305bb7ec2c48fc91",
-   "kaynak": "06b8646e0dc52b4f24b4bb5437964c7704bc87f4a6ba79d02255c70e6861c091"
+   "dosya": "doku_icons-c9ae9ce814.pck",
+   "boyut": 1519572,
+   "sha256": "c9ae9ce8140be5c4fd4c184770b491d2565d02dd30378c8738220fd02176d075",
+   "kaynak": "741ba5438b2b2bec7720b64ca5fb940da6e5b3d462f7b9396de4276389eea39b"
   },
   {
    "ad": "doku_items.pck",
-   "dosya": "doku_items-098c051372.pck",
-   "boyut": 16354316,
-   "sha256": "098c05137287eb66739a7aac1604ca13c8fe2cb242c3f6df09f28dcecc74281c",
-   "kaynak": "e35c8848d3aba11e1bb9cba33137416e865b2fa94d2290d7430ce37049d8a517"
+   "dosya": "doku_items-91faab87e0.pck",
+   "boyut": 21960324,
+   "sha256": "91faab87e05003ed880d78bf373ff56822a53282b5f81b110d2d8acda746a369",
+   "kaynak": "739916bf381feb3a7d0c7bfd490f8ac508e737718e619816a25aa79e85bc7533"
   },
   {
    "ad": "doku_road.pck",
@@ -147,10 +147,10 @@
   },
   {
    "ad": "ses_hepsi.pck",
-   "dosya": "ses_hepsi-f27b2550da.pck",
-   "boyut": 3022952,
-   "sha256": "f27b2550da872bb98b8a7b2c5726aa9ee5e125c8656d2810874cd3c8d96fd5b8",
-   "kaynak": "9e6975fdf729ef22dfecb995c0d24350d577221283eaca48fc6b0b6070dd5d8b"
+   "dosya": "ses_hepsi-2d7652856d.pck",
+   "boyut": 3082184,
+   "sha256": "2d7652856d4ab88077ed473b2f535aa875a93e1c518433a2e0d55dd7e0de0e7b",
+   "kaynak": "e7013a31eaaa37c424fb6ed06974cad78eb105f26cee4c002a6cda8666f433df"
   }
  ]
 }
