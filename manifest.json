@@ -1,5 +1,5 @@
 {
- "surum": "0.146.0",
+ "surum": "0.147.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-f4551d79de.pck",
-   "boyut": 20851692,
-   "sha256": "f4551d79de58fb6e5e7b7077aa38bafdcd1e9bad6feffa3ff05f2f449fa8dffa",
+   "dosya": "oyun-52c4020402.pck",
+   "boyut": 14638708,
+   "sha256": "52c40204024cd3fb5e69f9d78c5743f447fd72f860752c58b1435379083f1413",
    "kaynak": null
   },
   {
@@ -146,6 +146,13 @@
    "kaynak": "1ea2e1d767a67c07f1523df4b3931877960e0865c86a85eb30afad6277c2f7f1"
   },
   {
+   "ad": "model_dekor.pck",
+   "dosya": "model_dekor-6fdfad82f0.pck",
+   "boyut": 42802932,
+   "sha256": "6fdfad82f079ea15960520d2ae92c481cecb7b3c132b07fd39d78986df1bfab0",
+   "kaynak": "d5ef5144abba26d1795bafaad0a21e547f40f28443d4c9f71cb4056e562e6984"
+  },
+  {
    "ad": "model_evkiti.pck",
    "dosya": "model_evkiti-56108409df.pck",
    "boyut": 823688,
@@ -154,10 +161,10 @@
   },
   {
    "ad": "model_evler.pck",
-   "dosya": "model_evler-5ad2ffdafe.pck",
-   "boyut": 39201316,
-   "sha256": "5ad2ffdafeb69f003cefbc392810d6141de1a2a5154f92728e7971e34a7533e2",
-   "kaynak": "48177e577e9f42fa96aa059c0a005cf65f36b03ce689f67ad30030e85313851c"
+   "dosya": "model_evler-4d3761c4d8.pck",
+   "boyut": 39213092,
+   "sha256": "4d3761c4d812c428c6db881f14c42a3d9c412e644de05d0bcad9f439dc05a95d",
+   "kaynak": "f992c5f870b17b8861ccd115290f180fce8ba09868bae9695e984d265ddc8dfa"
   },
   {
    "ad": "model_items.pck",
