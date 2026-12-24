@@ -1,5 +1,5 @@
 {
- "surum": "0.149.0",
+ "surum": "0.150.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-38dd4fe298.pck",
-   "boyut": 14663652,
-   "sha256": "38dd4fe298ce765d26b96128477d7d85c277d8aedc9b3a085c797b5ce7c4ece9",
+   "dosya": "oyun-cf42bb868b.pck",
+   "boyut": 14686988,
+   "sha256": "cf42bb868b451a244d3fb165ad9f7c9cfad1d033b18a9efa277cb912cef39f5e",
    "kaynak": null
   },
   {
@@ -53,6 +53,13 @@
    "boyut": 19467460,
    "sha256": "0a46f62efe1ee37d9ce118852c14f2cbb64461cc18d8219e0397c6af9098c4a6",
    "kaynak": "e7aecabdd301421b3b9c7334ca3935f192972d910169969853d6fb3e1af23bf2"
+  },
+  {
+   "ad": "doku_dekor_street.pck",
+   "dosya": "doku_dekor_street-76715a6fe2.pck",
+   "boyut": 47376364,
+   "sha256": "76715a6fe2f6324e66d6391e91a059e1b2fc566da522c43b67d4a949280ab9a4",
+   "kaynak": "dcb5f259d84eae254f4e05fd3552ee2c1b10aa1fff4d5d235c2da3aea87403db"
   },
   {
    "ad": "doku_dekor_yard.pck",
@@ -109,6 +116,13 @@
    "boyut": 5986948,
    "sha256": "5e73ac008b922684af9b6d820caf4f60fc124b9dc3f73e939654d5d109bfea26",
    "kaynak": "c8928228593ad4ef5d46686bd56e2e04690e969c351ecf269313afea452887dc"
+  },
+  {
+   "ad": "doku_street.pck",
+   "dosya": "doku_street-e9b39b5947.pck",
+   "boyut": 46148336,
+   "sha256": "e9b39b59476bbc06221d9cd5d774f5221419c552b0a55701167193217fffcfba",
+   "kaynak": "bddef27319dcc22d15271237c0c13fe633b58072202f69eec4b9d7cdb3c6c1bd"
   },
   {
    "ad": "doku_structures.pck",
@@ -200,6 +214,13 @@
    "boyut": 2072844,
    "sha256": "9dd2a9815fc992141d6d1b3ccc75bdb0fcb3680c68c78a2cb4d55864d55059a1",
    "kaynak": "784bd1bb41565496d960c07796e3530fd92e594b3b782c802380f5cbd218e4a0"
+  },
+  {
+   "ad": "model_sokak.pck",
+   "dosya": "model_sokak-a93f4b214f.pck",
+   "boyut": 3956424,
+   "sha256": "a93f4b214fd08747edd579b5f2f17a3b30440039dc08e90e052d0c712e9a56be",
+   "kaynak": "021994bd389603786f7bb54de2af6ad8ece1be7c71b764ddd424157086c29c3b"
   },
   {
    "ad": "model_world.pck",
