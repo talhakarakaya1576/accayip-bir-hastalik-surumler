@@ -1,5 +1,5 @@
 {
- "surum": "0.152.0",
+ "surum": "0.153.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-90ede75762.pck",
-   "boyut": 14720500,
-   "sha256": "90ede75762475ee9eb2d64184a5aca8aaf5001209e41f9932a311e4bc7c2719b",
+   "dosya": "oyun-9022d265a0.pck",
+   "boyut": 14764748,
+   "sha256": "9022d265a08750f918703efb4212f2b0f9398f6a60ace617296c784680d0ac24",
    "kaynak": null
   },
   {
@@ -231,10 +231,10 @@
   },
   {
    "ad": "model_evler.pck",
-   "dosya": "model_evler-07f0c53e1d.pck",
-   "boyut": 39217060,
-   "sha256": "07f0c53e1d5fa2e7d0c55658fe0f5800c4be94ecec0146407a8f4e640671a6e8",
-   "kaynak": "c23659349c126144f2577b7169e360a34227a039db8666ab480d9a724129672c"
+   "dosya": "model_evler-609afd4006.pck",
+   "boyut": 62290980,
+   "sha256": "609afd40066a54c94c0483d4b55233b08a116ff4fecdc10b60b0c7bb3352de51",
+   "kaynak": "0e838946705d3829a6124856701e275256b5453fcb6e1d656ccb171023f87e04"
   },
   {
    "ad": "model_hangar.pck",
