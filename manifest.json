@@ -1,5 +1,5 @@
 {
- "surum": "0.150.0",
+ "surum": "0.151.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-cf42bb868b.pck",
-   "boyut": 14686988,
-   "sha256": "cf42bb868b451a244d3fb165ad9f7c9cfad1d033b18a9efa277cb912cef39f5e",
+   "dosya": "oyun-b24292e6e0.pck",
+   "boyut": 14706280,
+   "sha256": "b24292e6e021b6b913a45f7e1bd8a30a1682e0ebce76d5e474535335fb382334",
    "kaynak": null
   },
   {
@@ -32,6 +32,13 @@
    "boyut": 74009504,
    "sha256": "dfdf7812aed7e1240f7e6c6e982b6a0c7617b8abd9443f4b53ef66ff6ce6ec94",
    "kaynak": "755fd2a36f07f7c05ab1646bf1a6621e3ec906a74b19a790029b5136e4966f2d"
+  },
+  {
+   "ad": "doku_dekor_hangar.pck",
+   "dosya": "doku_dekor_hangar-cc2658a4e6.pck",
+   "boyut": 65207188,
+   "sha256": "cc2658a4e687dbd23b0480d64e1276206751c5aebf2a9c8ffcab1ea5fda8e9db",
+   "kaynak": "baa216a3df25c6733e5bb87df7bb192d614f79a204585c864e446c760835183b"
   },
   {
    "ad": "doku_dekor_home.pck",
@@ -105,10 +112,10 @@
   },
   {
    "ad": "doku_map.pck",
-   "dosya": "doku_map-2396e4d447.pck",
+   "dosya": "doku_map-520e27d150.pck",
    "boyut": 7704644,
-   "sha256": "2396e4d44778883327a227fa48c5914074211ab9ca514520b2e4fe6ec010896d",
-   "kaynak": "145e976b621ec394fbb5946b5b5698cc079d465a92630c6cbac2ed36e35b43db"
+   "sha256": "520e27d150e6d9d006169dba8775554354c56ca98a2cb5a91766fc255746c5c9",
+   "kaynak": "474dab971ed86075355531bf2728578a3dea79f3dd84bba6168007c7fcdb054f"
   },
   {
    "ad": "doku_road.pck",
@@ -207,6 +214,13 @@
    "boyut": 39217060,
    "sha256": "07f0c53e1d5fa2e7d0c55658fe0f5800c4be94ecec0146407a8f4e640671a6e8",
    "kaynak": "c23659349c126144f2577b7169e360a34227a039db8666ab480d9a724129672c"
+  },
+  {
+   "ad": "model_hangar.pck",
+   "dosya": "model_hangar-976ffa72cc.pck",
+   "boyut": 3241588,
+   "sha256": "976ffa72ccf9dff655d0e4c98a52d41a1d74d9b830943c9b7f0d6c907b676972",
+   "kaynak": "0b4e248405cca81bc218b82eff98f8b36c95d877b12f4e85aaed172032480a43"
   },
   {
    "ad": "model_items.pck",
