@@ -1,5 +1,5 @@
 {
- "surum": "0.178.0",
+ "surum": "0.179.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-ee8a32f828.pck",
-   "boyut": 32917180,
-   "sha256": "ee8a32f828a67a0e0c8b047b468be5625c6ecccce818f237f3afc3fea53a66c5",
+   "dosya": "oyun-9d2ab7948e.pck",
+   "boyut": 32947196,
+   "sha256": "9d2ab7948ee8f857d504b56389eb534b9fea228767266de5fdd26f7b5486e02d",
    "kaynak": null
   },
   {
@@ -81,6 +81,13 @@
    "boyut": 47376364,
    "sha256": "ba4ae82178c12d3b0c2ba2c656684cbfa43cfc54449313faa05cd28013a04264",
    "kaynak": "2fe8732b7010ccfae39673dc0280cb01a14d8c3c723550a5647ce87e4ff2549d"
+  },
+  {
+   "ad": "doku_dekor_survive.pck",
+   "dosya": "doku_dekor_survive-08faf0e560.pck",
+   "boyut": 50292492,
+   "sha256": "08faf0e560c5004e4d0cbe6c1182a750f849bcb14b7155394efaf48731eda7d2",
+   "kaynak": "484f65fa3029957574734fa3999ca9b8c2e2a2e2b447553ed7218eff397be2a8"
   },
   {
    "ad": "doku_dekor_yard.pck",
@@ -161,10 +168,10 @@
   },
   {
    "ad": "doku_ui.pck",
-   "dosya": "doku_ui-5ca8e93a93.pck",
-   "boyut": 4531532,
-   "sha256": "5ca8e93a93bb1f52dfa8510921a224eaf9d8b8119df7377da038f4b6aa6c6f40",
-   "kaynak": "46aad68492545098acfa296a187d9d2a0ed24d72ebbb88d8c0d0758357fbad89"
+   "dosya": "doku_ui-eb3852d44c.pck",
+   "boyut": 5367840,
+   "sha256": "eb3852d44c8c00559556f7bff00529457654c556717c8f9052819a7656f8c7cd",
+   "kaynak": "79e7da5ccf0fe93b185cc1bbdd9338960d67c455ae7e171c0ab9118a52d581f0"
   },
   {
    "ad": "doku_vegetation.pck",
@@ -231,10 +238,10 @@
   },
   {
    "ad": "model_evler.pck",
-   "dosya": "model_evler-609afd4006.pck",
-   "boyut": 62290980,
-   "sha256": "609afd40066a54c94c0483d4b55233b08a116ff4fecdc10b60b0c7bb3352de51",
-   "kaynak": "0e838946705d3829a6124856701e275256b5453fcb6e1d656ccb171023f87e04"
+   "dosya": "model_evler-166a9698da.pck",
+   "boyut": 64265748,
+   "sha256": "166a9698da8dc88db6c65a3279af2368185656711bc15f0c53b656ec26633d32",
+   "kaynak": "68a04921587ff5a23e16b3e11d873d175086c958053be9687d563ba61948bb7e"
   },
   {
    "ad": "model_hangar.pck",
@@ -242,6 +249,13 @@
    "boyut": 3241588,
    "sha256": "976ffa72ccf9dff655d0e4c98a52d41a1d74d9b830943c9b7f0d6c907b676972",
    "kaynak": "0b4e248405cca81bc218b82eff98f8b36c95d877b12f4e85aaed172032480a43"
+  },
+  {
+   "ad": "model_hayatta.pck",
+   "dosya": "model_hayatta-ef137970af.pck",
+   "boyut": 2865972,
+   "sha256": "ef137970af27f78b1eaf3d797ea581219d35907437ec5dc6425cc6bed9de0fa7",
+   "kaynak": "8d9f5e0ec8f9d8c12a8f6ffa08c063be046edfafdac46c0699bb1bc8b5720f22"
   },
   {
    "ad": "model_items.pck",
