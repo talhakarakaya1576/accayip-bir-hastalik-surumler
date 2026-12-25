@@ -1,5 +1,5 @@
 {
- "surum": "0.167.0",
+ "surum": "0.168.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-fce023970b.pck",
-   "boyut": 28801792,
-   "sha256": "fce023970b41bbc6209868847a50f28c9662614a1b143bc6e701ea5fedf12a25",
+   "dosya": "oyun-05b388180e.pck",
+   "boyut": 31674092,
+   "sha256": "05b388180e0781a53db88c73d99a62ecba720f32fb3bf382adf4b625898737a7",
    "kaynak": null
   },
   {
@@ -182,10 +182,10 @@
   },
   {
    "ad": "doku_vehicles.pck",
-   "dosya": "doku_vehicles-06635d0bd4.pck",
-   "boyut": 3574876,
-   "sha256": "06635d0bd4de4a4e0b50979ccb46314067da345ef33d81b2ed233767acbfb513",
-   "kaynak": "589edd09e2cada88faefb358e39f4e0e0fddd4771f648366fbebeab4d3d8f996"
+   "dosya": "doku_vehicles-4c804d6561.pck",
+   "boyut": 5295320,
+   "sha256": "4c804d65618d42197f128c3cc0ecb90247e5a98c2c41e35a1fc3476f90ae42bd",
+   "kaynak": "c57c2bc967a5b19b35ac696082f8e872e7004039af37e1fdb269a791b1862793"
   },
   {
    "ad": "doku_vfx.pck",
