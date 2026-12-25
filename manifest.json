@@ -1,5 +1,5 @@
 {
- "surum": "0.169.0",
+ "surum": "0.170.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-f83a52318f.pck",
-   "boyut": 31674540,
-   "sha256": "f83a52318fef7b6d1a81b040bd3e56afb36c8ef6b000707c3cd07d33f747fcc9",
+   "dosya": "oyun-7926f3ab28.pck",
+   "boyut": 32534656,
+   "sha256": "7926f3ab28f3718c38e7401146dc32c811d6513a031e077c9e3feeb2e665ab51",
    "kaynak": null
   },
   {
@@ -119,17 +119,17 @@
   },
   {
    "ad": "doku_icons.pck",
-   "dosya": "doku_icons-d294860013.pck",
-   "boyut": 1543464,
-   "sha256": "d29486001354e24526d61bd7916098004946b56b68d10160bcc4288299f4ef39",
-   "kaynak": "cc4319e8fa8b5ebbb002088e04e01c70e87849da7876bb3fae10b5f1724c10d7"
+   "dosya": "doku_icons-4c8ced9624.pck",
+   "boyut": 1555164,
+   "sha256": "4c8ced9624c9b0adcb224ff1cf13582faa3dbe28203f5ca8fa22bf36bf7165ab",
+   "kaynak": "019b1bdedb4eeeb7bdd7b7767e77bf5dcf04b196db18b8f5c34ded7d9db482af"
   },
   {
    "ad": "doku_items.pck",
-   "dosya": "doku_items-2af3b7866c.pck",
-   "boyut": 63497624,
-   "sha256": "2af3b7866c38c5c3827ab99a8721777c6b6493fc5b362a9243b668bc3412135a",
-   "kaynak": "488e76226f0aa747c9b4590c501383b4588d97de09295937882b920f09c712fb"
+   "dosya": "doku_items-365753347b.pck",
+   "boyut": 66395300,
+   "sha256": "365753347bf5e4b8619d67b53aab50bad4c73572b6f2db26d78294eaa8141bce",
+   "kaynak": "7b39242a8d1cd79c0ce0bf8e897fbb3581dd1fac2c27705734dcc05f88dbb8f2"
   },
   {
    "ad": "doku_map.pck",
@@ -280,10 +280,10 @@
   },
   {
    "ad": "ses_hepsi.pck",
-   "dosya": "ses_hepsi-95e6d4bf62.pck",
-   "boyut": 3121832,
-   "sha256": "95e6d4bf6248df2da40d7e48acc53c0586f4ee77c0439f6d6f20601858e5c941",
-   "kaynak": "85677031dc3933a087e5ff86ce7a2035630135474d08ffe2817b50e832269574"
+   "dosya": "ses_hepsi-1ef1cfd8f7.pck",
+   "boyut": 3163932,
+   "sha256": "1ef1cfd8f758a040b61ec4e5900bf5f35f797e261398251bf6a804d7a27682cc",
+   "kaynak": "00ce34ac71fa3ab69affced5ea011cb3c3d330bfcf7d65270d9633943a5ec3ef"
   }
  ]
 }
