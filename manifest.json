@@ -1,5 +1,5 @@
 {
- "surum": "0.188.0",
+ "surum": "0.189.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-66a6d1cf2a.pck",
-   "boyut": 41789860,
-   "sha256": "66a6d1cf2a2fd4c2003daf06afbf16edf4d62aea07b217662e29a5e7a8da3ce8",
+   "dosya": "oyun-f96a73d0c4.pck",
+   "boyut": 41814760,
+   "sha256": "f96a73d0c4b6a8126f7b4c07fcb4550cc61cf00282eac6db889d007bef74d4d4",
    "kaynak": null
   },
   {
@@ -196,10 +196,10 @@
   },
   {
    "ad": "doku_world.pck",
-   "dosya": "doku_world-6b87172b0b.pck",
-   "boyut": 86765296,
-   "sha256": "6b87172b0b687ab43d423c57e46464e434c0f973f287e41478037c7cbb1f5718",
-   "kaynak": "bdb4a2074b4e6794e3a748f3d205aad16e7e458452ee33f854b6c049e66b597a"
+   "dosya": "doku_world-9882ba2a04.pck",
+   "boyut": 88224692,
+   "sha256": "9882ba2a04fa622f7d85082d96efd070d0f4a12d5476cdc80624bff4a600e5ad",
+   "kaynak": "ff03799cfadf3ebfbe58c226d0047afa3de3b2130d0e26f64d51ea0902ae6ac2"
   },
   {
    "ad": "model_animals.pck",
