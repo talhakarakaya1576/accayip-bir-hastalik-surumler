@@ -1,5 +1,5 @@
 {
- "surum": "0.175.0",
+ "surum": "0.176.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-f81e060ab7.pck",
-   "boyut": 32646564,
-   "sha256": "f81e060ab7795f9e5af84173b172e31af683b8f80984a8a6a40225e60aa2d46c",
+   "dosya": "oyun-e28b5da5cb.pck",
+   "boyut": 32786804,
+   "sha256": "e28b5da5cbf515b43275e3cf421dd02b85326934bd7030931c891cf574f94727",
    "kaynak": null
   },
   {
@@ -88,13 +88,6 @@
    "boyut": 15420784,
    "sha256": "4d67d6d82de3d38b148b656c1a15191ff389539916891df123f61302b493fd68",
    "kaynak": "0e49e00cecae4de8ab0f7af70b406a478743a70a07f4cfd9559ad4c38aef7b94"
-  },
-  {
-   "ad": "doku_diger.pck",
-   "dosya": "doku_diger-96f9f95dbb.pck",
-   "boyut": 9812,
-   "sha256": "96f9f95dbbad80ecd67af88f300a81b2340f48fbf2feab97f9ba8a114313fae9",
-   "kaynak": "e9b65f16aa689aeeadfdcdfee8c4bbd9b7c8a4e682b075f3c65cfb4e2b591e4f"
   },
   {
    "ad": "doku_evkiti.pck",
