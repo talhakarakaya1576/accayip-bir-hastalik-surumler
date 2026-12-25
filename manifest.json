@@ -1,5 +1,5 @@
 {
- "surum": "0.161.0",
+ "surum": "0.162.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-84b6ee7d47.pck",
-   "boyut": 25919556,
-   "sha256": "84b6ee7d47b2eaaf44e620cec7b1e34cf95a917a7bae585d387f23e6fe2e9065",
+   "dosya": "oyun-090362c4da.pck",
+   "boyut": 25918468,
+   "sha256": "090362c4da6b0fbda725d6462e3605a87947d6ff73b4c2865ed1444c5c0556a3",
    "kaynak": null
   },
   {
@@ -119,17 +119,17 @@
   },
   {
    "ad": "doku_icons.pck",
-   "dosya": "doku_icons-c159115460.pck",
-   "boyut": 1523048,
-   "sha256": "c159115460dae5bcdaadca0d9487a1ee5626436b0f0b03e77ad664223da4a761",
-   "kaynak": "666760dcc9869b6174697f5caced379fe9e441fd7e556284d56b20a8af4d3a5b"
+   "dosya": "doku_icons-fcbf653740.pck",
+   "boyut": 1539880,
+   "sha256": "fcbf6537405e040c6ebd5bd06ad856e994dcea9d1a73986b6eeecadf75b10c8d",
+   "kaynak": "685d6c15a64c92b9502727b9f624c93dfb1856563eba15205b09393827ac2254"
   },
   {
    "ad": "doku_items.pck",
-   "dosya": "doku_items-1f31093abe.pck",
-   "boyut": 52527608,
-   "sha256": "1f31093abec247a090bb2acfca800f3373d619d496c8ed90623ca429fb220b2b",
-   "kaynak": "995a09757b363f48267f208c4908d33717de66035d53b3be93663045826ff674"
+   "dosya": "doku_items-2af3b7866c.pck",
+   "boyut": 63497624,
+   "sha256": "2af3b7866c38c5c3827ab99a8721777c6b6493fc5b362a9243b668bc3412135a",
+   "kaynak": "488e76226f0aa747c9b4590c501383b4588d97de09295937882b920f09c712fb"
   },
   {
    "ad": "doku_map.pck",
@@ -252,10 +252,10 @@
   },
   {
    "ad": "model_items.pck",
-   "dosya": "model_items-ec15e68b92.pck",
-   "boyut": 6851660,
-   "sha256": "ec15e68b92dc9231fd480b60ad50035613b446c31b01730ced2838a12b715e85",
-   "kaynak": "120b4c495f68037dc12eb853597a53cfce92ca179c127d748fbb6300f8c1c33f"
+   "dosya": "model_items-95b15db790.pck",
+   "boyut": 8257584,
+   "sha256": "95b15db7902b36748d13b6ba0322f54cdf64c267ddff0ff0987e1a7befc5330e",
+   "kaynak": "54e9762279d60c60b25158ea249d8cfd083b83002ab1dca82767157699057feb"
   },
   {
    "ad": "model_sokak.pck",
