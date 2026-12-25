@@ -1,5 +1,5 @@
 {
- "surum": "0.163.0",
+ "surum": "0.164.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-78b0d58014.pck",
-   "boyut": 25927424,
-   "sha256": "78b0d5801491292d8875ba718ade335f9028337294aaadc60e4b69f16e2beada",
+   "dosya": "oyun-9cce2b1586.pck",
+   "boyut": 25926524,
+   "sha256": "9cce2b1586c8644b20d9a5b38f0707392282ad00689d7656d138c5bb213037d8",
    "kaynak": null
   },
   {
@@ -119,10 +119,10 @@
   },
   {
    "ad": "doku_icons.pck",
-   "dosya": "doku_icons-fcbf653740.pck",
-   "boyut": 1539880,
-   "sha256": "fcbf6537405e040c6ebd5bd06ad856e994dcea9d1a73986b6eeecadf75b10c8d",
-   "kaynak": "685d6c15a64c92b9502727b9f624c93dfb1856563eba15205b09393827ac2254"
+   "dosya": "doku_icons-d294860013.pck",
+   "boyut": 1543464,
+   "sha256": "d29486001354e24526d61bd7916098004946b56b68d10160bcc4288299f4ef39",
+   "kaynak": "cc4319e8fa8b5ebbb002088e04e01c70e87849da7876bb3fae10b5f1724c10d7"
   },
   {
    "ad": "doku_items.pck",
@@ -154,10 +154,10 @@
   },
   {
    "ad": "doku_structures.pck",
-   "dosya": "doku_structures-4134217a38.pck",
-   "boyut": 36127360,
-   "sha256": "4134217a385329f7b32cfee87217222e70a702e1e8f7969cd83daea3668f5f6b",
-   "kaynak": "9c7cd4bee470993cd0d06cf3fd21b147b4d95a977d02ec26632dc9404af699e7"
+   "dosya": "doku_structures-e869e4576d.pck",
+   "boyut": 70756240,
+   "sha256": "e869e4576d11f5ebebe18383206f7e69af3fbc40c6eca707eee8b54ff257f0de",
+   "kaynak": "7488832c53e250463ee110403f0672c5d379d5893726eb1650f954ca10ea6920"
   },
   {
    "ad": "doku_terrain.pck",
@@ -263,6 +263,13 @@
    "boyut": 3956424,
    "sha256": "a93f4b214fd08747edd579b5f2f17a3b30440039dc08e90e052d0c712e9a56be",
    "kaynak": "021994bd389603786f7bb54de2af6ad8ece1be7c71b764ddd424157086c29c3b"
+  },
+  {
+   "ad": "model_structures.pck",
+   "dosya": "model_structures-7f02c0506d.pck",
+   "boyut": 3317360,
+   "sha256": "7f02c0506d4f0754132e827f453ac8fc4d34e78f04120de80bc581d215766a46",
+   "kaynak": "49c8a182a171bd679678054d937798b1cca095f8d50878bea6f90bfc35db37d0"
   },
   {
    "ad": "model_world.pck",
