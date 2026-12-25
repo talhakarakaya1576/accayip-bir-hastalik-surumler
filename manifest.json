@@ -1,5 +1,5 @@
 {
- "surum": "0.193.0",
+ "surum": "0.194.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-90a812e18f.pck",
-   "boyut": 57268556,
-   "sha256": "90a812e18f39bda095d69617137024bff292c68170257dc228ad3542d73eebf4",
+   "dosya": "oyun-fd3666ea58.pck",
+   "boyut": 57273356,
+   "sha256": "fd3666ea58545552a587e36ffdd9fac3cd36f2bdf6f1e184cf8390251040ddfa",
    "kaynak": null
   },
   {
