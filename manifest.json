@@ -1,5 +1,5 @@
 {
- "surum": "0.226.0",
+ "surum": "0.227.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-8b0c287425.pck",
-   "boyut": 99517260,
-   "sha256": "8b0c2874259952c38400860e36639632e15e170904156ccda4efef363e0cea96",
+   "dosya": "oyun-ee4902c4cc.pck",
+   "boyut": 98401152,
+   "sha256": "ee4902c4cc65d9a0a80c5dc946d10f09ac572a8a73ae5c00ed58c533fca849d1",
    "kaynak": null
   },
   {
@@ -140,17 +140,17 @@
   },
   {
    "ad": "doku_icons.pck",
-   "dosya": "doku_icons-8fa4639cf3.pck",
-   "boyut": 1880048,
-   "sha256": "8fa4639cf3ed4450be3b7bb5de329c7c01a2a70ec3c1c513e206e836e10fd5c3",
-   "kaynak": "b0abbcaa2c06df876788ff810d4ecabe15c203243fb7496d97a8ca3724c00653"
+   "dosya": "doku_icons-daaa47daa9.pck",
+   "boyut": 1888932,
+   "sha256": "daaa47daa9e896e1703431f7c39c9aa12064840ccb0161916ec6f0bdb99b455d",
+   "kaynak": "8a8b518301f59978f750d540d83c7230f8428d21d852eafed5e8aaf8f2dbd2c1"
   },
   {
    "ad": "doku_items.pck",
-   "dosya": "doku_items-3347833880.pck",
-   "boyut": 94320580,
-   "sha256": "334783388034ff318622fc7b301ed6408f08a1ec4dbcc765e0bf401cc1589123",
-   "kaynak": "01d946d52353d3463c0faa6ca0e644c9b4f0b4e177f3d4f6e5bde75173b6c3ce"
+   "dosya": "doku_items-2d0ba3dc4f.pck",
+   "boyut": 97457928,
+   "sha256": "2d0ba3dc4f92b0a6133e6fe604e3669804dd0e635dfb1f5473c828769e85dc9f",
+   "kaynak": "388c794f0dab99ccf95b0ed34836b7c16c05a31d7074c8a438cc6636ed18c080"
   },
   {
    "ad": "doku_map.pck",
@@ -287,10 +287,10 @@
   },
   {
    "ad": "model_items.pck",
-   "dosya": "model_items-e52099dd9f.pck",
-   "boyut": 8892372,
-   "sha256": "e52099dd9fb0ff6beb6d5fa8b06e3af9b3e0dfff345b59f58620033b98210e95",
-   "kaynak": "cfb167d445c39149a91dd2ab813e1608d3f27852ee6e3f927fe45097cedbc53a"
+   "dosya": "model_items-27e1af31b0.pck",
+   "boyut": 11193864,
+   "sha256": "27e1af31b0fdbb8a9f8b3784366078e83e17fcf99da15733f9b475e712644167",
+   "kaynak": "feca19e3940e5d616e0a53b3257e0a2f298cbb2de6fd17e2c11ba9012764316d"
   },
   {
    "ad": "model_kasaba.pck",
@@ -343,10 +343,10 @@
   },
   {
    "ad": "ses_hepsi.pck",
-   "dosya": "ses_hepsi-4fd88eafce.pck",
-   "boyut": 3325488,
-   "sha256": "4fd88eafce1368699a23111c16948920094bb364156e0af0769268666c7dc740",
-   "kaynak": "352ce61c0ce0d2eb7ddc18d619d867e3bb5e61aa0a905425d1925bd0620fd39e"
+   "dosya": "ses_hepsi-2f69b735e2.pck",
+   "boyut": 3371560,
+   "sha256": "2f69b735e21a2bc55900881f640660d4dba30162cef9f21e38bbd1f7d4604f92",
+   "kaynak": "e7131633b71340ad683263ae3835e67690bc717ce3bc869473518c521f2d5649"
   }
  ]
 }
