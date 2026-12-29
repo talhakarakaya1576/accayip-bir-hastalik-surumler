@@ -1,5 +1,5 @@
 {
- "surum": "0.239.0",
+ "surum": "0.240.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-a7d23061d8.pck",
-   "boyut": 98611348,
-   "sha256": "a7d23061d88cef37ce4b5529c6fb3cf253046dda0f87eac5ae1bfa7ed15bb33d",
+   "dosya": "oyun-f0b6186d58.pck",
+   "boyut": 98615720,
+   "sha256": "f0b6186d588d0a8dbbd602a8da89e68aa15a060b29252fbbc449a74cc17008f2",
    "kaynak": null
   },
   {
@@ -280,10 +280,10 @@
   },
   {
    "ad": "model_drive_car.pck",
-   "dosya": "model_drive_car-f00429987c.pck",
-   "boyut": 8628568,
-   "sha256": "f00429987c2527b63a725833f355666b7a8f4d06630ee61fd11143ee32bf3e6c",
-   "kaynak": "65a1800c3cf9d74b8dcf05527ac65a5403b31590ccfc9884460b83ba541a7f5f"
+   "dosya": "model_drive_car-99df16e1bc.pck",
+   "boyut": 10679864,
+   "sha256": "99df16e1bc9beb7329b4a2b5577f48f34baa7d1abdb1b739b6230da37e5158ed",
+   "kaynak": "5345c6ab580c2fdf49bc6693c2b0dcca0b30fa00787030001a2c3c6cb84fb77f"
   },
   {
    "ad": "model_dukkan.pck",
