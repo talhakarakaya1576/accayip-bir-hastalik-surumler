@@ -1,5 +1,5 @@
 {
- "surum": "0.233.0",
+ "surum": "0.234.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-9fad5926e6.pck",
-   "boyut": 98546200,
-   "sha256": "9fad5926e6b8f8f8e1b33c0ad1ca758d2ebeae61282e06e3607231ed3ca79c09",
+   "dosya": "oyun-e751521a68.pck",
+   "boyut": 98564804,
+   "sha256": "e751521a683aa760e5b4ea7b6a0c079effe83f9b8d64b0438f57a9c28c0a88ae",
    "kaynak": null
   },
   {
@@ -133,10 +133,10 @@
   },
   {
    "ad": "doku_drive_car.pck",
-   "dosya": "doku_drive_car-01712ddf73.pck",
+   "dosya": "doku_drive_car-fc98966ab2.pck",
    "boyut": 2820892,
-   "sha256": "01712ddf73fa12e4481467eb09d8502671e1988a828cd9d1f132860f03107579",
-   "kaynak": "84e393dd93c6ba5a2e0070e03dc37d3eba3a4fd2f45344a5c963a9353ba4e53b"
+   "sha256": "fc98966ab2901a70f4c94d9cb902cd20f44c131c4ff6652d4a7af4003d16c6d3",
+   "kaynak": "b6a4cfea80b26ed8a843c5d59f03215c8e75a3f0cea1d5bf34deeccbc1a56618"
   },
   {
    "ad": "doku_evkiti.pck",
@@ -280,10 +280,10 @@
   },
   {
    "ad": "model_drive_car.pck",
-   "dosya": "model_drive_car-033add39d3.pck",
-   "boyut": 6423608,
-   "sha256": "033add39d346056ebd866e9fe23dd980078f27f25a336b5c98c294966375277a",
-   "kaynak": "c2be6ff30995822ca466a1bed8ea87159306f36098e9ec52a8f7a4f3c39077e0"
+   "dosya": "model_drive_car-f00429987c.pck",
+   "boyut": 8628568,
+   "sha256": "f00429987c2527b63a725833f355666b7a8f4d06630ee61fd11143ee32bf3e6c",
+   "kaynak": "65a1800c3cf9d74b8dcf05527ac65a5403b31590ccfc9884460b83ba541a7f5f"
   },
   {
    "ad": "model_dukkan.pck",
@@ -385,10 +385,10 @@
   },
   {
    "ad": "ses_hepsi.pck",
-   "dosya": "ses_hepsi-30f12aed70.pck",
-   "boyut": 3758996,
-   "sha256": "30f12aed70ccf9816f8033a6d901bf3e8d7204b3a2bbab07f2bcc89e6bf40690",
-   "kaynak": "eb01d7ba33cb92eeddded68c7d8a33f780bf77443694b85db299c9b965df30b7"
+   "dosya": "ses_hepsi-141a166d50.pck",
+   "boyut": 3739024,
+   "sha256": "141a166d505cbba75cf8b51a153a3146d812247552128db52f802442eac61236",
+   "kaynak": "d02348338faebc26aad8b566d5120707d5e27d4cd88c65fde4e8f84e5017d6c5"
   }
  ]
 }
