@@ -1,5 +1,5 @@
 {
- "surum": "0.232.0",
+ "surum": "0.233.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-0fb6372ebd.pck",
-   "boyut": 98542936,
-   "sha256": "0fb6372ebd8bfde23f86ee3f90fcaa6d09b90b2e7bd9cbdc48b40d346968579c",
+   "dosya": "oyun-9fad5926e6.pck",
+   "boyut": 98546200,
+   "sha256": "9fad5926e6b8f8f8e1b33c0ad1ca758d2ebeae61282e06e3607231ed3ca79c09",
    "kaynak": null
   },
   {
@@ -42,10 +42,10 @@
   },
   {
    "ad": "doku_dekor_fire.pck",
-   "dosya": "doku_dekor_fire-d98af299b6.pck",
-   "boyut": 33269540,
-   "sha256": "d98af299b68be050c95f2e57517d6482c30130db29ba9d298393c4a76d2dc013",
-   "kaynak": "cea302712d38c6eac6bc933070326cb5cdbc59f202863a4de788c6d6c1e19335"
+   "dosya": "doku_dekor_fire-50afd128b0.pck",
+   "boyut": 54538264,
+   "sha256": "50afd128b0d8a3789ec0e8719b0a313a39c585b5ee51bceb104b0538ef0b771a",
+   "kaynak": "57c5b1ebf1238ab41fb73cb884319cba3fbae88c8a0c7f99902edc22e14b4cf2"
   },
   {
    "ad": "doku_dekor_hangar.pck",
@@ -91,10 +91,10 @@
   },
   {
    "ad": "doku_dekor_school.pck",
-   "dosya": "doku_dekor_school-6eb41edaf0.pck",
-   "boyut": 32082548,
-   "sha256": "6eb41edaf0a7d798a4e106d5df2f20d6188a9566766c489169850c631b4e1021",
-   "kaynak": "9feb33f58aaf5e2fa61de983339909e9f38289517a7d7294c2ab43b5a4792505"
+   "dosya": "doku_dekor_school-92553ac61c.pck",
+   "boyut": 44573564,
+   "sha256": "92553ac61c11261294bbefb25f97dc2d509231fb0776a56a4b54c0816e72467c",
+   "kaynak": "61a84ceaa98cefb1b6c66d08e0a0c91fb6f4db4cc8774e07d7b7a7b50b0c442e"
   },
   {
    "ad": "doku_dekor_station.pck",
@@ -119,10 +119,10 @@
   },
   {
    "ad": "doku_dekor_town.pck",
-   "dosya": "doku_dekor_town-8398b55b02.pck",
-   "boyut": 11088304,
-   "sha256": "8398b55b02b3d1f78faf1528255cdf726b0f12e8de4cab26944637a3efe83734",
-   "kaynak": "4aa219d0f5d407035481c28bd0114afe067c4aa856c7ec545c5556fccf41d1c6"
+   "dosya": "doku_dekor_town-e1e0b10731.pck",
+   "boyut": 16779132,
+   "sha256": "e1e0b10731fe98de8ce9ea67152fe2447570abbe9cf42726f4db1aacc2e9d8b1",
+   "kaynak": "8fed9d9564e61af2fce1efa0ed118b2f4741eb174d5140b9c3d917de1733ca99"
   },
   {
    "ad": "doku_dekor_yard.pck",
