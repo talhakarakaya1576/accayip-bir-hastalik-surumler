@@ -1,5 +1,5 @@
 {
- "surum": "0.228.0",
+ "surum": "0.229.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-1274d83a60.pck",
-   "boyut": 98430752,
-   "sha256": "1274d83a60f3eb4401a5349336a3a8c7773e462bcf1e7ae20c4b05943c7a4242",
+   "dosya": "oyun-5b108f737b.pck",
+   "boyut": 98437200,
+   "sha256": "5b108f737b6c143398b95389b57cff9c401a842f34730c7edb268e82e0c352a2",
    "kaynak": null
   },
   {
@@ -343,10 +343,10 @@
   },
   {
    "ad": "ses_hepsi.pck",
-   "dosya": "ses_hepsi-2f69b735e2.pck",
-   "boyut": 3371560,
-   "sha256": "2f69b735e21a2bc55900881f640660d4dba30162cef9f21e38bbd1f7d4604f92",
-   "kaynak": "e7131633b71340ad683263ae3835e67690bc717ce3bc869473518c521f2d5649"
+   "dosya": "ses_hepsi-01a70e2856.pck",
+   "boyut": 3399304,
+   "sha256": "01a70e285677003f4f82f7c7806bca176b6ca885e7fc8675cba3617f8871c2a0",
+   "kaynak": "13bb16ee6d4b23322e2ff4c51489e2d558f255dac4a0ace2ae2c16287a520a72"
   }
  ]
 }
