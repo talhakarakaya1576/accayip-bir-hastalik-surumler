@@ -1,5 +1,5 @@
 {
- "surum": "0.249.0",
+ "surum": "0.250.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-d6e635fa3f.pck",
-   "boyut": 4071060,
-   "sha256": "d6e635fa3f5f0aea05ac9f490597fc35f9464b8c4283eaf6d95b9df3164568eb",
+   "dosya": "oyun-c1d8d2511d.pck",
+   "boyut": 4077536,
+   "sha256": "c1d8d2511d380d7877801348a4de013e1b8485bf0c94a70cac2d8478770a65a9",
    "kaynak": null
   },
   {
@@ -546,10 +546,10 @@
   },
   {
    "ad": "model_characters.pck",
-   "dosya": "model_characters-6fdd336820.pck",
-   "boyut": 19466220,
-   "sha256": "6fdd336820ee4fecc5f5c3a932e6bc661632e6d4e3d9ab12c66cc7563195aa38",
-   "kaynak": "4d1ed73aa301b264dcc8649a2c043c8d08363030871df00dee3a608a70c7b4b0"
+   "dosya": "model_characters-be341addb3.pck",
+   "boyut": 19518796,
+   "sha256": "be341addb3adaebe62d47d87f9090c25a5c8b7f544c4f35695a34f6dfaa49d34",
+   "kaynak": "bd99100cef790c85af83211868f98b64ef945434ae12750bb0e43eec182582f4"
   },
   {
    "ad": "model_dekor.pck",
