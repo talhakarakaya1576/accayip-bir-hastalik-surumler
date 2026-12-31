@@ -1,5 +1,5 @@
 {
- "surum": "0.266.0",
+ "surum": "0.267.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-f6a0a3c154.pck",
-   "boyut": 4213964,
-   "sha256": "f6a0a3c15428c496aa31c33a6e797fca2faa2b1f1d8794ff56770dc928e8f46c",
+   "dosya": "oyun-4721a29f7f.pck",
+   "boyut": 4222632,
+   "sha256": "4721a29f7f9a9f74cbd2b8da3dbd3d7664221753f1688b67818091c70d9c9059",
    "kaynak": null
   },
   {
@@ -504,10 +504,10 @@
   },
   {
    "ad": "doku_map.pck",
-   "dosya": "doku_map-0b983eb5a2.pck",
+   "dosya": "doku_map-ea93f56e97.pck",
    "boyut": 7704644,
-   "sha256": "0b983eb5a208ed2208ad639b1338c0a7fb74ac285c6f3489e35dd9529786a53d",
-   "kaynak": "27e97c90e73756f6b0bb4abfae3b631af5d7049d5840e139bba72c4fa2f2061b"
+   "sha256": "ea93f56e97efd98b7cca93494cbfdb5834e20748181843ef95d418431a7e4cdc",
+   "kaynak": "2664911e6d3306abf2825b885aa117e3c1fe01a61ee72b9c76213f9bc243dcfb"
   },
   {
    "ad": "doku_road.pck",
@@ -819,24 +819,24 @@
   },
   {
    "ad": "model_sehir_0.pck",
-   "dosya": "model_sehir_0-89341b30aa.pck",
-   "boyut": 14517136,
-   "sha256": "89341b30aac099708dc19fa8d2320a8376188d03a7c7ac8ee5bbe13714433eed",
-   "kaynak": "97c0722b717534f47b6b08d59d635b36bba40c9330b2ea14dac1e3d1e54fe0ef"
+   "dosya": "model_sehir_0-df7895db97.pck",
+   "boyut": 14694112,
+   "sha256": "df7895db9712d16a52b6aa923c5830a9c6973324ba8e85d31a8d8670f4ccd252",
+   "kaynak": "924dbcfa68fab77db877707b082e28f3ac9db9afaac27f2093d00790edeb3942"
   },
   {
    "ad": "model_sehir_10.pck",
-   "dosya": "model_sehir_10-9916cb25f3.pck",
-   "boyut": 14342216,
-   "sha256": "9916cb25f3cb98103873b565a365e85cda99dbf53cc84703cbdeb2fe8ff62ff8",
-   "kaynak": "826f90253d7477b4bad01c0cc45748443fe091cea9a37384cf3629619b0a6366"
+   "dosya": "model_sehir_10-9b406f34d3.pck",
+   "boyut": 14453848,
+   "sha256": "9b406f34d3b972c3733731714e4f96206869f225f82504935fd551b87c9b77a3",
+   "kaynak": "9e5a6de02b14a863188b6d27e57668bf37cc7c65be91c34f10b44bcbe1ad4635"
   },
   {
    "ad": "model_sehir_11.pck",
-   "dosya": "model_sehir_11-dbc4076b50.pck",
-   "boyut": 12611264,
-   "sha256": "dbc4076b50141a0a9a997fa0fc05b808bcc179e9e3442974f0f6b5fd80633969",
-   "kaynak": "d9750e1492a20b766ae25fab8e94375b3db8b2535b7cc4b6d4deb592e01e3865"
+   "dosya": "model_sehir_11-e5e01f2967.pck",
+   "boyut": 12836768,
+   "sha256": "e5e01f29674be439bb8d60731ab8baea08e168415aa125ec079956f6113434d4",
+   "kaynak": "9c74e38289746780af4865b726722bb31b6a809995cd023b170ef7776377f3ab"
   },
   {
    "ad": "model_sokak_00.pck",
