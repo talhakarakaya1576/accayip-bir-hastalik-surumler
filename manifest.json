@@ -1,5 +1,5 @@
 {
- "surum": "0.269.0",
+ "surum": "0.271.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-2c816f0117.pck",
-   "boyut": 4234512,
-   "sha256": "2c816f01176926113d641a37e583282a7745d206431b827e868bc50e9f864fb9",
+   "dosya": "oyun-00c9b38283.pck",
+   "boyut": 4271972,
+   "sha256": "00c9b382832bccd5bec4e86417df4057cdc1a2c0fc8b993606347eb8c9106188",
    "kaynak": null
   },
   {
@@ -172,6 +172,13 @@
    "boyut": 12848504,
    "sha256": "631edba3510d88cf308a733b8630aec4455d9cc1c9afe7e39481ddb3cf8cba30",
    "kaynak": "f80374fc83d2a885b2691220d25b40f72d9acc7934c8e19c5f2e4b647706af3f"
+  },
+  {
+   "ad": "doku_dekor_dead.pck",
+   "dosya": "doku_dekor_dead-0faa4bb470.pck",
+   "boyut": 16779060,
+   "sha256": "0faa4bb470561db6e3f74a507d00e05a854be85cd6e029d7f75a24ab03b19822",
+   "kaynak": "7f01469b238adab2b303bffff562aaece3133dac14c854ddcf0a4546ab9b04a2"
   },
   {
    "ad": "doku_dekor_dirt.pck",
@@ -560,10 +567,10 @@
   },
   {
    "ad": "doku_map.pck",
-   "dosya": "doku_map-ea93f56e97.pck",
-   "boyut": 7704644,
-   "sha256": "ea93f56e97efd98b7cca93494cbfdb5834e20748181843ef95d418431a7e4cdc",
-   "kaynak": "2664911e6d3306abf2825b885aa117e3c1fe01a61ee72b9c76213f9bc243dcfb"
+   "dosya": "doku_map-daae9fc1e1.pck",
+   "boyut": 7724856,
+   "sha256": "daae9fc1e17b6e96bafa069778e4e0465e783d8016341782d47d92a95551a646",
+   "kaynak": "908519d441a66d076e17c60a62a02bc3c139dd15d0911066e80beae87364b0bf"
   },
   {
    "ad": "doku_road.pck",
@@ -893,6 +900,13 @@
    "boyut": 7252280,
    "sha256": "edd9db5a70a43a5211fdce94a6b9cc31b32bec207a8b658c3aa9cd130aeb5b88",
    "kaynak": "da0cb2d97a102fec889c156cbf296fda08ec15de4be913298107c89aa9fb9097"
+  },
+  {
+   "ad": "model_olu.pck",
+   "dosya": "model_olu-5cd1259168.pck",
+   "boyut": 16592524,
+   "sha256": "5cd1259168e7ec64b3cebebd8e1d04fdb0c0299a1b04bb9cf534c6505e783583",
+   "kaynak": "149d081badc2ec5906ea13affac3f45c4329c84e91ab8c1c67b46120d5927ab5"
   },
   {
    "ad": "model_sehir_0.pck",
