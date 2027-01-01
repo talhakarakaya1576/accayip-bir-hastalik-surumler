@@ -1,5 +1,5 @@
 {
- "surum": "0.274.0",
+ "surum": "0.275.0",
  "motor": "4.7.2",
  "baslatici_min": 1,
  "ana": "oyun.pck",
@@ -7,9 +7,9 @@
  "paketler": [
   {
    "ad": "oyun.pck",
-   "dosya": "oyun-9a9e017efb.pck",
-   "boyut": 4392388,
-   "sha256": "9a9e017efb9b05fec55c67f58ce3ac721d017886d37163f41db9d8ed68b808e3",
+   "dosya": "oyun-5147ef6119.pck",
+   "boyut": 4435164,
+   "sha256": "5147ef6119c06ed0f800411d75609a77700fe8f1691a1a13d8c336911afc398c",
    "kaynak": null
   },
   {
@@ -20,11 +20,53 @@
    "kaynak": "64df66a97a4a6c01dbd55297f4425d90d052384d4319040880e4f5c4251d64ba"
   },
   {
-   "ad": "doku_characters.pck",
-   "dosya": "doku_characters-e1e2d98026.pck",
-   "boyut": 42445212,
-   "sha256": "e1e2d980266e53deacb7eb8bc1130ac64ab7962a7ade83eddf5ffa8e8e433c79",
-   "kaynak": "7545f1616f7d22e241b91eef21036881defbccca8269abf15676e5d6fa3cc4c1"
+   "ad": "doku_characters_00.pck",
+   "dosya": "doku_characters_00-554156e3cf.pck",
+   "boyut": 17392840,
+   "sha256": "554156e3cf503833b4834f9bae226fabbf81f6cb3d9407eaf63dad5553d6d636",
+   "kaynak": "9a0cfe00d0ffee375850a00a99b13f39bb0a03a58ae6cc8290300f456d989008"
+  },
+  {
+   "ad": "doku_characters_01.pck",
+   "dosya": "doku_characters_01-14384ce14d.pck",
+   "boyut": 4402624,
+   "sha256": "14384ce14db4a2243bf4e3058d22e2862bd52ebaf493ffc380ed78b7f551ea75",
+   "kaynak": "cbd23865d9c0145107489b2e65aa9b0ee723a235541561cadc2e7b3a340fdffc"
+  },
+  {
+   "ad": "doku_characters_100.pck",
+   "dosya": "doku_characters_100-21005158a1.pck",
+   "boyut": 11326672,
+   "sha256": "21005158a13f3d005f0a8e82b97f4364dbe4d5fe4188eb2f3d43296b598350cf",
+   "kaynak": "f44c22de384124b034e433f8cbde1441b78631f40ae5ff16abfff338ea2b14f0"
+  },
+  {
+   "ad": "doku_characters_101100.pck",
+   "dosya": "doku_characters_101100-7691ff32e8.pck",
+   "boyut": 699764,
+   "sha256": "7691ff32e837932ad603a21f2634269bb7a0ea790124201dd0f5758cf20aa441",
+   "kaynak": "4a27666efd7972c2536815b1ee617af888ed0850dfa42c90ddfda35d6687c336"
+  },
+  {
+   "ad": "doku_characters_101101.pck",
+   "dosya": "doku_characters_101101-447117afe8.pck",
+   "boyut": 19602836,
+   "sha256": "447117afe8ecc7822456d62e326e64b094f860b440af2a577b10f1f56c76ad3b",
+   "kaynak": "eac0fb070b6329b081b9cfbdb29d8b46b49e51c999281778de5e98c415a1e7d7"
+  },
+  {
+   "ad": "doku_characters_10111.pck",
+   "dosya": "doku_characters_10111-99385a2158.pck",
+   "boyut": 175476,
+   "sha256": "99385a2158aefa6965326f40583758d95272978662d8c94f2c91816ea08b8b38",
+   "kaynak": "6f2d07d78d02ee308d47ca2640cce37aa4d087a7803e0ce0d06b4820ee62b052"
+  },
+  {
+   "ad": "doku_characters_11.pck",
+   "dosya": "doku_characters_11-863d4a5de0.pck",
+   "boyut": 17510380,
+   "sha256": "863d4a5de0df1af305cd5880e9746559562e1472e4fcdfe7c2a196f118cc2180",
+   "kaynak": "4ebaf5cc14ce86d60bdaf2102a2916106308e964b5f1978ac8923717b0166c76"
   },
   {
    "ad": "doku_decor_00.pck",
@@ -755,11 +797,18 @@
    "kaynak": "a2d67df0adca1dae572f678650e2a6b15bf951361cc1a8562487fa8f52d6a433"
   },
   {
-   "ad": "model_characters.pck",
-   "dosya": "model_characters-be341addb3.pck",
+   "ad": "model_characters_0.pck",
+   "dosya": "model_characters_0-550e3304f0.pck",
    "boyut": 19518796,
-   "sha256": "be341addb3adaebe62d47d87f9090c25a5c8b7f544c4f35695a34f6dfaa49d34",
+   "sha256": "550e3304f04783d7c7013414350d7e93cbae26e70de826d39379b362c63c527d",
    "kaynak": "bd99100cef790c85af83211868f98b64ef945434ae12750bb0e43eec182582f4"
+  },
+  {
+   "ad": "model_characters_1.pck",
+   "dosya": "model_characters_1-4b2be7e50d.pck",
+   "boyut": 1695900,
+   "sha256": "4b2be7e50d21656f0d0ee77d5564bc3f0ccd49ad652746eb4ca925cf6d14167d",
+   "kaynak": "94f758ac24976c422bfe38c00be6b635a2d1845977f758a097d09ea3d966a083"
   },
   {
    "ad": "model_dekor_00.pck",
@@ -1092,10 +1141,10 @@
   },
   {
    "ad": "ses_hepsi.pck",
-   "dosya": "ses_hepsi-49b0ae7cd5.pck",
-   "boyut": 3941100,
-   "sha256": "49b0ae7cd5411e83a9aa15ab38fc9894373730bef4b964261f70a3a3195a0a61",
-   "kaynak": "227e29587e813debb3ce0591e172b93f9ce1052a541110b85e0af1abf27b7a27"
+   "dosya": "ses_hepsi-803c5249d7.pck",
+   "boyut": 4176248,
+   "sha256": "803c5249d79c8100d1fa0308cc63644db58c13667d5b1098d2afd32be3fd5bbb",
+   "kaynak": "1557f1f4bfb7c1136ee9aa76092f328cfb1d5b0da3e8a3ef32827b7902cff8e8"
   }
  ]
 }
